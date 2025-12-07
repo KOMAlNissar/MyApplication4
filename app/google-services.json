@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "552286371948",
+    "firebase_url": "https://labtask-2810b-default-rtdb.firebaseio.com",
+    "project_id": "labtask-2810b",
+    "storage_bucket": "labtask-2810b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552286371948:android:00a649d408c4a878779849",
+        "android_client_info": {
+          "package_name": "com.example.myapplication4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzwCl_uNmWRQc78I59Qs_za1mO9cK6sW0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

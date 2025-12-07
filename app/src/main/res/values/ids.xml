@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="etEmail" type="id" />
+    <item name="main" type="id" />
+    <item name="et_website" type="id" />
+    <item name="et_email" type="id" />
+    <item name="et_phone" type="id" />
+    <item name="et_name" type="id" />
+    <item name="btn_save" type="id" />
+    <item name="saveProfile" type="id" />
+    <item name="profile" type="id" />
+    <item name="alerts" type="id" />
+    <item name="editProfile" type="id" />
+    <item name="btn_update_profile" type="id" />
+    <item name="analytics" type="id" />
+    <item name="settings" type="id" />
+</resources>
